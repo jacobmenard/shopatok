@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Shopatok",
+    "slug": "shopatok",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shopatok.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E5E0FF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.shopatok.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Shopatok uses your photos so you can add them to product reviews.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "shopatok",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
